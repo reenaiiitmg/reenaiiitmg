@@ -2,7 +2,7 @@
 
 ### Senior Frontend Engineer | React | Angular | TypeScript
 
-7+ years of experience building scalable enterprise web applications.
+8+ years of experience building scalable enterprise web applications.
 
 I specialize in building reusable, responsive and high-performance
 frontend applications using modern JavaScript frameworks.
@@ -17,7 +17,7 @@ frontend applications using modern JavaScript frameworks.
 
 ## About Me
 
-Senior Frontend Engineer with 7+ years of experience building
+Senior Frontend Engineer with 8+ years of experience building
 enterprise web applications.
 
 My primary expertise includes React.js, Angular, TypeScript,
